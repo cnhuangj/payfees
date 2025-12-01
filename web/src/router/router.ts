@@ -5,6 +5,7 @@ import { type RouteRecord, type RouterMenu, MenuEnum } from "./types";
 import { cloneDeep } from "lodash-es";
 
 const modules = import.meta.glob("../views/**/**.vue");
+console.log('Modules keys:', Object.keys(modules).filter(key => key.includes('payfees')));
 
 const routerComponents: Recordable = {
   Layout,

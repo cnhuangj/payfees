@@ -10,6 +10,11 @@
 // +----------------------------------------------------------------------
 use think\facade\Route;
 use think\middleware\Throttle;
+
+//加载系统路由
+include_once __DIR__ . '/system.php';
+//加载缴费系统路由
+include_once __DIR__ . '/payfees.php';
 //登录模块
 Route::group(function () {
     //账号登录

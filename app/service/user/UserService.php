@@ -3,7 +3,7 @@
 namespace app\service\user;
 
 use core\base\BaseService;
-use app\model\system\{User, AuthAccess, menu};
+use app\model\system\{User, AuthAccess, Menu};
 
 class UserService extends BaseService
 {
@@ -63,7 +63,7 @@ class UserService extends BaseService
     private function getRules(array $roles)
     {
         $menu_id = AuthAccess::getPermission($roles);
-        $data = menu::where('type', 2)->whereIn('id', $menu_id)->sort('asc')->column('rules');
+        $data = Menu::where('type', 2)->whereIn('id', $menu_id)->order('sort', 'asc')->column('rules');
         return $data;
     }
 

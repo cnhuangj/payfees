@@ -8,6 +8,10 @@ use app\model\system\traits\UserRoleTrait;
 use core\facade\Util;
 class User extends BaseModel
 {
+    // 设置表名
+    protected $name = 'user';
+    // 设置主键
+    protected $pk = 'id';
 
     use UserSearch;
     use UserRoleTrait;

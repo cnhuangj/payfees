@@ -6,6 +6,10 @@ use core\base\BaseModel;
 
 class Menu extends BaseModel
 {
+    // 设置表名
+    protected $name = 'menu';
+    // 设置主键
+    protected $pk = 'id';
 
     //菜单类型
     public function getTypeTextAttr($value, $data)

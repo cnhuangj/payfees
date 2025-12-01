@@ -13,9 +13,9 @@
 
 <script lang="ts" setup>
 import { omit, keys } from "lodash-es";
+import { radioGroupProps } from "ant-design-vue/lib/radio/Group";
 import type { RadioGroupProps } from "ant-design-vue";
 import type { FormItemProps } from "ant-design-vue";
-import { radioGroupProps } from "ant-design-vue/lib/Radio/Group";
 import { formItemProps } from "ant-design-vue/lib/form";
 import { useVModel } from "@vueuse/core";
 import { apiProps } from "./props";

@@ -1,6 +1,6 @@
 import { makeCode } from "@/api/system/generator";
 import { isProdMode } from "@/utils";
-export default function useGenerator(showLoading: boolean = true) {
+export default function useGenerator(showLoading = true) {
   const generatorCode = (id: string) => {
     const { message } = useMessage();
     const key = "updatable";

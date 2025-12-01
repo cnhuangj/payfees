@@ -37,7 +37,7 @@ class AuthService extends BaseService
         }
 
         // 获取用户信息
-        $user = User::field('status,id,password')->getByUsername($username);
+        $user = User::field('status,id,password')->where('username', $username)->find();
 
         if (!$user || !password_verify($password, $user->password)) {
             $limiter->recordFailedAttempt($username);
